@@ -1,47 +1,25 @@
-🐍 PygameSnake
+# 🐍 Pygame Snake
+**A classic Snake game built with Python using `pygame`.** Play a retro arcade game with smooth controls, growing difficulty, and high-score tracking.
 
-A simple classic Snake game built with Python and Pygame. Control the snake, eat food, and avoid crashing into walls or yourself.
+## 🚀 Features
 
-🚀 Features
-🎮 Classic Snake Gameplay
-Move the snake with arrow keys
-Eat food to grow longer and increase your score
-Game ends if the snake hits a wall or itself
+### 🎮 Classic Snake Gameplay
+- Move the snake using wasd keys
+- Eat food to grow longer
+- Avoid hitting walls or your own tail
+- Score increases as you eat more food(planned)
 
-🖌️ Simple Graphics
-Retro-style visuals using pygame.draw
-Color-coded snake and food for clear visibility
+### ⚡ Smooth Controls & Gameplay
+- Responsive snake movement
+- Retro pixel-style graphics with smooth animations
 
-🧩 Game Mechanics
-Food spawns randomly on the grid
-Dynamic score tracking
-Collision detection with walls and snake body
+### 🌈 Customization (Planned)
+- Different snake colors
+- Customizable game speed
+- Optional sound effects for eating and game over
 
-⏱️ Smooth Controls
-Real-time snake movement
-Responsive keyboard input for precise control
+### Author 
+Lazar Ginic
 
-⚙️ Installation
-Clone the repository
-Install required dependency:
-pip install pygame
 
-Run the game:
-python vezba.py
-
-📦 Project Structure
-Assets/ — optional folder for images or sounds
-vezba.py — main game script
-README.md — this file
-
-🌟 Future Improvements
-
-Add Pause/Resume functionality
-Include a Game Over and Restart screen
-Save high scores locally
-Add sound effects and background music
-Implement difficulty levels (snake speeds up over time)
-Add customizable graphics and colors
-
-💡 Author
-Laki59
+git clone https://github.com/Laki59/PygameSnake.git
